@@ -1,0 +1,59 @@
+.parent {
+background-color: #d6d5d5;
+margin: 20px auto;
+width: 100%;
+display: grid;
+grid-template-columns: repeat(4,370px) ;
+gap: 20px;
+justify-content: center;
+
+}
+.parent div {
+padding: 15px;
+background-color: #ffffff;
+font-size: 1.5em;
+border-bottom: 4px solid rgb(238, 8, 8);
+line-height: 30px;
+}
+.parent .one , .parent .six{
+grid-column: span 2;
+}
+.parent .three {
+grid-row: span 3;
+background-color: black;
+color: white;
+}
+.parent .five {
+grid-column: span 2;
+background-color: black;
+color: white;
+}
+.parent .four {
+grid-row: span 2;
+}
+.parent .eight {
+background-color: black;
+color: white;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
